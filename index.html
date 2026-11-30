@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prem Swarup Sharma Foundation Trust | PSSF India</title>
+<meta name="description" content="Prem Swarup Sharma Foundation Trust, Noida. Since 2012, providing food, clothing, education, healthcare and online legal advice to those in need.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f1d3a;
+    --ink-soft:#3d4a66;
+    --saffron:#a8802f;
+    --saffron-dark:#8a6620;
+    --gold:#c9a24d;
+    --serif:"Cormorant Garamond",Georgia,serif;
+    --display:Cinzel,"Times New Roman",serif;
+    --cream:#fbf7f0;
+    --sand:#f3ebdd;
+    --line:#e6dccb;
+    --white:#ffffff;
+    --radius:18px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  .eyebrow{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--saffron-dark);margin-bottom:14px}
+  section{padding:96px 0}
+  .section-head{max-width:680px;margin-bottom:52px}
+  .section-head h2{font-size:clamp(2rem,4vw,2.8rem)}
+  .section-head p{color:var(--ink-soft);margin-top:14px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:999px;font-weight:600;text-decoration:none;transition:.2s;border:2px solid transparent;font-size:1rem}
+  .btn-primary{background:var(--saffron);color:var(--white)}
+  .btn-primary:hover{background:var(--saffron-dark)}
+  .btn-ghost{border-color:var(--ink);color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--white)}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(251,247,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:104px}
+  .brand{display:flex;align-items:center;gap:16px;text-decoration:none}
+  .brand-mark{width:74px;height:74px;flex-shrink:0}
+  .brand-mark svg{width:100%;height:100%;display:block}
+  .brand-name{font-family:var(--display);font-weight:700;font-size:1.55rem;line-height:1.05;letter-spacing:.04em;color:var(--ink)}
+  .brand-name small{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:600;font-size:.82rem;color:var(--saffron-dark);letter-spacing:.32em;margin-top:6px}
+  .brand-name small::before,.brand-name small::after{content:"";height:1px;width:22px;background:var(--gold)}
+  h1,h2,h3{letter-spacing:.005em}
+  .nav-links{display:flex;align-items:center;gap:32px;list-style:none}
+  .nav-links a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--ink-soft)}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-links .btn{color:var(--white);padding:10px 22px}
+  .menu-toggle{display:none;background:none;border:0;cursor:pointer;padding:8px}
+  .menu-toggle span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.2s}
+
+  /* Hero */
+  .hero{padding:72px 0 96px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(2.6rem,5.5vw,4.2rem);letter-spacing:-.01em}
+  .hero h1 em{font-style:normal;color:var(--saffron)}
+  .hero p.lead{font-size:1.15rem;color:var(--ink-soft);margin:22px 0 34px;max-width:520px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-visual{position:relative;height:520px}
+  .hero-visual .img-a{position:absolute;inset:0 18% 14% 0;border-radius:var(--radius);overflow:hidden}
+  .hero-visual .img-b{position:absolute;right:0;bottom:0;width:48%;height:52%;border-radius:var(--radius);overflow:hidden;border:6px solid var(--cream)}
+  .hero-visual img{width:100%;height:100%;object-fit:cover}
+  .hero-badge{position:absolute;left:-18px;bottom:40px;background:var(--white);border-radius:14px;padding:16px 20px;box-shadow:0 12px 30px rgba(20,33,61,.12)}
+  .hero-badge strong{font-family:var(--serif);font-size:1.7rem;display:block;line-height:1}
+  .hero-badge span{font-size:.82rem;color:var(--ink-soft)}
+
+  /* Stats */
+  .stats{background:var(--ink);color:var(--white);padding:48px 0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+  .stats strong{font-family:var(--serif);font-size:2.4rem;color:var(--gold);display:block}
+  .stats span{font-size:.92rem;opacity:.8}
+
+  /* Initiatives */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s}
+  .card-img{aspect-ratio:16/9;overflow:hidden}
+  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .card-img img{transform:scale(1.04)}
+  .card-body{padding:30px 34px 34px;position:relative}
+  .card-body .card-icon{margin-top:-58px;border:4px solid var(--white);background:var(--ink)}
+  .card-body .card-icon svg{stroke:var(--gold)}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,33,61,.08)}
+  .card-icon{width:54px;height:54px;border-radius:14px;background:var(--sand);display:grid;place-items:center;margin-bottom:22px}
+  .card-icon svg{width:26px;height:26px;stroke:var(--saffron-dark);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{font-size:1.4rem;margin-bottom:12px}
+  .card p{color:var(--ink-soft);font-size:.98rem}
+
+  /* About */
+  .about{background:var(--sand)}
+  .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+  .about-img{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5}
+  .about-img img{width:100%;height:100%;object-fit:cover}
+  .about h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:22px}
+  .about p{color:var(--ink-soft);margin-bottom:18px}
+  .pull{border-left:4px solid var(--saffron);padding:6px 0 6px 20px;font-family:var(--serif);font-size:1.25rem;color:var(--ink);margin:28px 0}
+
+  /* Legal advice */
+  .advice{background:linear-gradient(rgba(15,29,58,.93),rgba(15,29,58,.93)),url("https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1600&q=80") center/cover;color:var(--white);position:relative;overflow:hidden}
+  .advice-photo{border-radius:14px;overflow:hidden;aspect-ratio:16/9;margin-bottom:30px;border:1px solid rgba(201,162,77,.4)}
+  .advice-photo img{width:100%;height:100%;object-fit:cover}
+  .advice .section-head p{color:rgba(255,255,255,.75)}
+  .advice .eyebrow{color:var(--gold)}
+  .advice-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
+  .advice-info h2{font-size:clamp(2.2rem,4.5vw,3.2rem);margin-bottom:18px}
+  .advice-info > p{color:rgba(255,255,255,.78);margin-bottom:34px}
+  .steps{list-style:none;display:grid;gap:22px;margin-bottom:34px}
+  .steps li{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start}
+  .steps .n{width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-family:var(--display);font-weight:700}
+  .steps strong{display:block;font-family:var(--serif);font-size:1.35rem;color:var(--white)}
+  .steps span{font-size:.95rem;color:rgba(255,255,255,.7)}
+  .areas{display:flex;flex-wrap:wrap;gap:8px}
+  .areas span{font-size:.82rem;padding:6px 14px;border:1px solid rgba(201,162,77,.45);border-radius:999px;color:rgba(255,255,255,.85)}
+  .form-card{background:var(--white);color:var(--ink);border-radius:var(--radius);padding:40px;border-top:5px solid var(--gold)}
+  .form-card h3{font-size:1.8rem;margin-bottom:6px}
+  .form-card > p{font-size:.93rem;color:var(--ink-soft);margin-bottom:24px}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+  .field label{font-size:.85rem;font-weight:600}
+  .field label .req{color:#b3261e}
+  .field input,.field select,.field textarea{font:inherit;font-size:.97rem;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--cream);color:var(--ink);transition:.15s}
+  .field textarea{min-height:140px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,77,.22);background:var(--white)}
+  .check{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--ink-soft);margin:4px 0 22px}
+  .check input{margin-top:4px;accent-color:var(--ink)}
+  .form-card .btn{width:100%;justify-content:center;background:var(--ink);color:var(--white)}
+  .form-card .btn:hover{background:var(--saffron-dark)}
+  .form-card .btn:disabled{opacity:.6;cursor:wait}
+  .form-status{margin-top:16px;padding:14px 16px;border-radius:10px;font-size:.93rem;display:none}
+  .form-status.ok{display:block;background:#e9f5ec;color:#1d5e2f}
+  .form-status.err{display:block;background:#fdecea;color:#8c1d18}
+  .disclaimer{font-size:.78rem;color:var(--ink-soft);margin-top:18px;line-height:1.5}
+  .hp{position:absolute;left:-9999px}
+
+  /* Articles */
+  .articles{background:var(--white)}
+  .articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .article{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:.25s;background:var(--cream)}
+  .article:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,33,61,.08)}
+  .article-img{aspect-ratio:16/10;background:var(--sand);overflow:hidden}
+  .article-img img{width:100%;height:100%;object-fit:cover}
+  .article-img.placeholder{display:grid;place-items:center;font-family:var(--serif);font-size:3rem;color:var(--saffron)}
+  .article-body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .article-body h3{font-size:1.2rem}
+  .article-body p{font-size:.93rem;color:var(--ink-soft)}
+  .article-meta{margin-top:auto;font-size:.82rem;color:var(--ink-soft);padding-top:10px;border-top:1px solid var(--line)}
+  .article-meta strong{color:var(--ink);font-weight:600}
+  .center{text-align:center;margin-top:44px}
+
+  /* Team */
+  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .member{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .member-photo{aspect-ratio:1/1;overflow:hidden;background:var(--sand)}
+  .member-photo img{width:100%;height:100%;object-fit:cover;object-position:top}
+  .member-photo{position:relative}
+  .member-photo .team-img{position:absolute;inset:0;z-index:1}
+  .member-photo.placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(160deg,#e9dfcc,#d8c8a8);color:var(--ink-soft)}
+  .member-photo.placeholder svg{width:38%;fill:none;stroke:var(--saffron-dark);stroke-width:1.2;opacity:.7}
+  .member-photo.placeholder span{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+  .member-body{padding:26px}
+  .member-role{font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron-dark)}
+  .member h3{font-size:1.45rem;margin:6px 0 12px}
+  .member p{font-size:.94rem;color:var(--ink-soft)}
+  .member details{margin-top:12px}
+  .member summary{cursor:pointer;font-weight:600;font-size:.9rem;color:var(--ink);list-style:none}
+  .member summary::-webkit-details-marker{display:none}
+  .member summary::after{content:" +"}
+  .member details[open] summary::after{content:" −"}
+  .member details p{margin-top:10px}
+
+  /* CTA */
+  .cta{padding:0 0 96px}
+  .cta-box{background:linear-gradient(135deg,var(--saffron) 0%,#c8621a 100%);color:var(--white);border-radius:28px;padding:64px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+  .cta-box h2{font-size:clamp(2rem,4vw,2.8rem)}
+  .cta-box p{margin-top:14px;opacity:.92}
+  .cta-actions{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+  .btn-white{background:var(--white);color:var(--saffron-dark)}
+  .btn-white:hover{background:var(--ink);color:var(--white)}
+  .cta-contact{font-size:.95rem;opacity:.95}
+  .cta-contact a{font-weight:600}
+
+  /* Footer */
+  footer{background:var(--ink);color:rgba(255,255,255,.8);padding:64px 0 28px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.12)}
+  footer h4{color:var(--white);font-family:var(--serif);font-size:1.15rem;margin-bottom:16px}
+  footer ul{list-style:none;display:grid;gap:10px}
+  footer a{text-decoration:none}
+  footer a:hover{color:var(--gold)}
+  footer .brand-name{color:var(--white)}
+  footer .brand-name small{color:var(--gold)}
+  .foot-about{margin-top:18px;font-size:.93rem;max-width:360px}
+  .copy{padding-top:24px;font-size:.85rem;text-align:center;opacity:.6}
+
+  /* Responsive */
+  @media (max-width:960px){
+    section{padding:72px 0}
+    .hero-grid,.about-grid,.cta-box,.advice-grid{grid-template-columns:1fr}
+    .hero-visual{height:420px}
+    .articles-grid,.team-grid{grid-template-columns:1fr 1fr}
+    .stats-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta-box{padding:44px}
+  }
+  @media (max-width:720px){
+    .menu-toggle{display:block}
+    .nav{height:84px}
+    .brand-mark{width:54px;height:54px}
+    .brand-name{font-size:1.1rem}
+    .brand-name small{font-size:.62rem;letter-spacing:.22em}
+    .brand-name small::before,.brand-name small::after{width:12px}
+    .form-card{padding:28px 22px}
+    .nav-links{position:absolute;top:84px;left:0;right:0;background:var(--cream);flex-direction:column;align-items:flex-start;gap:0;padding:8px 24px 20px;border-bottom:1px solid var(--line);display:none}
+    .nav-links.open{display:flex}
+    .nav-links li{width:100%}
+    .nav-links a{display:block;padding:12px 0}
+    .nav-links .btn{display:inline-flex;margin-top:8px}
+    .cards,.advice-grid,.form-row,.articles-grid,.team-grid,.foot-grid{grid-template-columns:1fr}
+    .hero{padding:44px 0 72px}
+    .hero-visual{height:340px}
+    .hero-badge{left:10px}
+    .cta-box{padding:34px 26px}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="seal" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="49" fill="#0f1d3a"/>
+    <circle cx="50" cy="50" r="44" fill="none" stroke="#c9a24d" stroke-width="1.6"/>
+    <circle cx="50" cy="50" r="40.5" fill="none" stroke="#c9a24d" stroke-width=".7"/>
+    <g fill="none" stroke="#c9a24d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="50" y1="27" x2="50" y2="71"/>
+      <line x1="27" y1="35" x2="73" y2="35"/>
+      <path d="M30 35 L21 55 M30 35 L39 55"/>
+      <path d="M70 35 L61 55 M70 35 L79 55"/>
+    </g>
+    <path d="M19 55 Q30 66 41 55 Z" fill="#c9a24d"/>
+    <path d="M59 55 Q70 66 81 55 Z" fill="#c9a24d"/>
+    <circle cx="50" cy="25" r="3.4" fill="#c9a24d"/>
+    <rect x="40" y="70" width="20" height="4" rx="1" fill="#c9a24d"/>
+    <rect x="35" y="74.5" width="30" height="4" rx="1" fill="#c9a24d"/>
+  </symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <div class="brand-mark"><svg role="img" aria-label="PSSF seal"><use href="#seal"/></svg></div>
+      <div class="brand-name">Prem Swarup Sharma<small>FOUNDATION TRUST</small></div>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#initiatives">Initiatives</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#legal-advice">Legal Advice</a></li>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#donate" class="btn btn-primary">Donate</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Noida, Uttar Pradesh · Since 2012</span>
+        <h1>Creating positive change through <em>philanthropic</em> effort.</h1>
+        <p class="lead">The Prem Swarup Sharma Foundation Trust provides food, clothing, education, healthcare and opportunity to people and communities who need it most.</p>
+        <div class="hero-actions">
+          <a href="#donate" class="btn btn-primary">Donate Now →</a>
+          <a href="#initiatives" class="btn btn-ghost">See Our Work</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="img-a"><img src="https://images.unsplash.com/photo-1694286068611-d0c24cbc2cd5?auto=format&fit=crop&w=1100&q=80" alt="Volunteers serving food to children"></div>
+        <div class="img-b"><img src="https://images.unsplash.com/photo-1524069290683-0457abfe42c3?auto=format&fit=crop&w=700&q=80" alt="Smiling schoolchildren"></div>
+        <div class="hero-badge"><strong>12+ years</strong><span>of service to the community</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div><strong>2012</strong><span>Year founded</span></div>
+      <div><strong>4</strong><span>Core initiatives</span></div>
+      <div><strong>35+</strong><span>Years of legal experience</span></div>
+      <div><strong>3</strong><span>Dedicated trustees</span></div>
+    </div>
+  </div>
+
+  <!-- Initiatives -->
+  <section id="initiatives">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Our Initiatives</span>
+        <h2>Creating meaningful change</h2>
+        <p>Four programmes, one goal: dignity and opportunity for every person we reach.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1677128912094-36d988ce198b?auto=format&fit=crop&w=800&q=80" alt="Volunteers serving meals" loading="lazy"></div>
+          <div class="card-body">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 11h18M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+          <h3>Food &amp; Clothing Distribution</h3>
+          <p>We believe access to food and clothing is fundamental to human dignity. We supply individuals and families facing economic hardship, so that no one in our community goes hungry or lacks warm, dignified clothing.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1692269725836-fbd72e98883f?auto=format&fit=crop&w=800&q=80" alt="Children in a classroom" loading="lazy"></div>
+          <div class="card-body">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 2 3 4 6 4s6-2 6-4V9"/></svg></div>
+          <h3>Education Empowerment</h3>
+          <p>Education breaks the cycle of poverty. We support children from underprivileged backgrounds with scholarships, study materials and access to quality schooling, along with tutoring and mentorship.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1700832082200-af7deeb63d9b?auto=format&fit=crop&w=800&q=80" alt="Stethoscope and blood pressure gauge" loading="lazy"></div>
+          <div class="card-body">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/><path d="M12 9v6M9 12h6"/></svg></div>
+          <h3>Healthcare Outreach</h3>
+          <p>We improve access to healthcare for vulnerable people through preventive care, medical consultations and health education. With local providers, we offer free or subsidised services and screenings.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1780504863007-44f229d4d33f?auto=format&fit=crop&w=800&q=80" alt="Tailor working at a sewing machine" loading="lazy"></div>
+          <div class="card-body">
+          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11"/><path d="M10 21v-6h4v6"/></svg></div>
+          <h3>Economic Empowerment</h3>
+          <p>We offer training and support so people can build marketable skills, start small businesses or find work. We also provide microfinance loans and financial-literacy training for sustainable livelihoods.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <div class="about-img"><img src="https://images.unsplash.com/photo-1692269725911-87697c558be1?auto=format&fit=crop&w=900&q=80" alt="Girls studying in a classroom"></div>
+      <div>
+        <span class="eyebrow">About Us</span>
+        <h2>Uplifting all by helping</h2>
+        <p>Amid the many challenges in our world, some people choose to rise above. Driven by compassion and determination, a few such people came together to form the Prem Swarup Sharma Foundation Trust.</p>
+        <p>Since 2012, we have relied on the passion of our members and volunteers to address social issues, promote sustainable development, and provide education, clothing and books.</p>
+        <p class="pull">Our mission goes beyond charity. We give tangible support with dignity and empowerment at its heart.</p>
+        <p>From warm clothing for those facing harsh winters to study materials for young learners, we keep spreading warmth, knowledge and hope through the simple act of giving.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Online Legal Advice -->
+  <section id="legal-advice" class="advice">
+    <div class="wrap advice-grid">
+      <div class="advice-info">
+        <span class="eyebrow">Online Legal Advice</span>
+        <h2>Have a legal question? Ask our advocates.</h2>
+        <div class="advice-photo"><img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80" alt="Statue of Lady Justice holding scales" loading="lazy"></div>
+        <p>Our trustees and associated advocates have decades of experience before courts, tribunals and arbitral bodies. Send us your query and an experienced advocate will review it and reply by email.</p>
+        <ol class="steps">
+          <li><div class="n">I</div><div><strong>Submit your query</strong><span>Describe your situation in the form. Include dates and key facts, not personal documents.</span></div></li>
+          <li><div class="n">II</div><div><strong>Review by an advocate</strong><span>Your query goes to an advocate with experience in that area of law.</span></div></li>
+          <li><div class="n">III</div><div><strong>Receive guidance</strong><span>We reply to your email with initial guidance and suggested next steps.</span></div></li>
+        </ol>
+        <div class="areas">
+          <span>Family &amp; Matrimonial</span><span>Property &amp; Tenancy</span><span>Criminal</span><span>Civil Disputes</span><span>Labour &amp; Employment</span><span>Tax</span><span>Consumer</span>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Submit Your Query</h3>
+        <p>Fields marked <span style="color:#b3261e">*</span> are required.</p>
+        <form id="adviceForm" novalidate>
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+          <div class="form-row">
+            <div class="field"><label for="f-name">Full name <span class="req">*</span></label><input id="f-name" name="Name" required></div>
+            <div class="field"><label for="f-email">Email <span class="req">*</span></label><input id="f-email" name="email" type="email" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="Phone" type="tel" placeholder="+91"></div>
+            <div class="field"><label for="f-city">City / State</label><input id="f-city" name="City"></div>
+          </div>
+          <div class="field"><label for="f-area">Area of law <span class="req">*</span></label>
+            <select id="f-area" name="Area of Law" required>
+              <option value="">Select an area</option>
+              <option>Family &amp; Matrimonial</option>
+              <option>Property &amp; Tenancy</option>
+              <option>Criminal</option>
+              <option>Civil Dispute</option>
+              <option>Labour &amp; Employment</option>
+              <option>Tax</option>
+              <option>Consumer Protection</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-subject">Subject <span class="req">*</span></label><input id="f-subject" name="Subject" required placeholder="e.g. Dispute with landlord over security deposit"></div>
+          <div class="field"><label for="f-query">Your query <span class="req">*</span></label><textarea id="f-query" name="Query" required placeholder="Describe the facts, relevant dates and what you would like advice on."></textarea></div>
+          <label class="check"><input type="checkbox" id="f-consent" required> I understand this is initial guidance only and does not create an advocate–client relationship.</label>
+          <button type="submit" class="btn" id="f-submit">Send Query →</button>
+          <div class="form-status" id="f-status" role="status"></div>
+        </form>
+        <p class="disclaimer">Queries are sent by email to pssfindiainfo@gmail.com and kept confidential. Advice given online is general in nature. For matters before a court, please consult an advocate in person.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Articles -->
+  <section id="articles" class="articles">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Latest Articles</span>
+        <h2>Legal insights from our community</h2>
+      </div>
+      <div class="articles-grid">
+        <a class="article" href="https://pssfindiainfo.wixsite.com/pssf-india/post/women-s-status-in-the-indian-legal-systema-summary-of-the-past-and-present" target="_blank" rel="noopener">
+          <div class="article-img"><img src="https://images.unsplash.com/photo-1637589267610-6c66fc2a086b?auto=format&fit=crop&w=700&q=80" alt=""></div>
+          <div class="article-body">
+            <h3>Women's Status in the Indian Legal System: Past and Present</h3>
+            <p>The legal system in India has changed significantly over time, with women gradually taking on more prominent roles in the field.</p>
+            <div class="article-meta"><strong>Mukta Sharma, Advocate</strong> · Jul 16, 2024</div>
+          </div>
+        </a>
+        <a class="article" href="https://pssfindiainfo.wixsite.com/pssf-india/post/changing-lives-donate-to-pssf-india-today" target="_blank" rel="noopener">
+          <div class="article-img"><img src="https://images.unsplash.com/photo-1790808735605-6ead35de2fee?auto=format&fit=crop&w=700&q=80" alt=""></div>
+          <div class="article-body">
+            <h3>Pre-Nuptial Agreements and Their Relevance in Today's Indian Society</h3>
+            <p>A look at pre-nuptial agreements and where they stand in modern Indian society.</p>
+            <div class="article-meta"><strong>Dipak Kumar Jena, AOR Supreme Court</strong> · Apr 21, 2024</div>
+          </div>
+        </a>
+        <a class="article" href="https://pssfindiainfo.wixsite.com/pssf-india/blog" target="_blank" rel="noopener">
+          <div class="article-img"><img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=700&q=80" alt="" loading="lazy"></div>
+          <div class="article-body">
+            <h3>Law and Obscenity</h3>
+            <p>Obscene content on the internet is a matter of great concern, spreading on a scale that resembles a pandemic.</p>
+            <div class="article-meta"><strong>Asad Alvi, Advocate</strong> · Feb 21, 2024</div>
+          </div>
+        </a>
+      </div>
+      <div class="center"><a href="https://pssfindiainfo.wixsite.com/pssf-india/blog" target="_blank" rel="noopener" class="btn btn-ghost">View all articles →</a></div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section id="team">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Meet the Team</span>
+        <h2>The people behind the Foundation</h2>
+      </div>
+      <div class="team-grid">
+        <article class="member">
+          <div class="member-photo placeholder"><img class="team-img" src="images/team/mukta-sharma.jpg" alt="Mukta Sharma" onerror="this.remove()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span>Photo coming soon</span></div>
+          <div class="member-body">
+            <div class="member-role">Trustee &amp; Founder</div>
+            <h3>Mukta Sharma</h3>
+            <p>A seasoned advocate with 35 years of practice across many fields of law, counsel to government authorities and companies, and an arbitrator in many cases.</p>
+            <details>
+              <summary>Read more</summary>
+              <p>She extended her passion for justice into social work by founding the Prem Swarup Sharma Foundation. She champions the rights of marginalised and vulnerable people, and her advocacy reaches beyond the courtroom into grassroots initiatives and awareness campaigns on pressing social issues.</p>
+            </details>
+          </div>
+        </article>
+        <article class="member">
+          <div class="member-photo placeholder"><img class="team-img" src="images/team/indu-misra.jpg" alt="Indu Misra" onerror="this.remove()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span>Photo coming soon</span></div>
+          <div class="member-body">
+            <div class="member-role">Trustee</div>
+            <h3>Indu Misra</h3>
+            <p>A former lawyer turned home-maker and social worker who now devotes her experience to serving the community.</p>
+            <details>
+              <summary>Read more</summary>
+              <p>Indu's philanthropic work ranges from helping underprivileged families to leading initiatives for women's empowerment and education. Her journey shows how professional skills can be turned toward a lasting impact on others' lives.</p>
+            </details>
+          </div>
+        </article>
+        <article class="member">
+          <div class="member-photo placeholder"><img class="team-img" src="images/team/ranjan-sharma.jpg" alt="Ranjan Sharma" onerror="this.remove()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span>Photo coming soon</span></div>
+          <div class="member-body">
+            <div class="member-role">Trustee</div>
+            <h3>Ranjan Sharma</h3>
+            <p>A tax and labour consultant who helps businesses with complex regulation, and gives his time and resources to social work.</p>
+            <details>
+              <summary>Read more</summary>
+              <p>Ranjan works on initiatives that uplift marginalised groups, promote education and advocate for workers' rights, from pro-bono services for small businesses to volunteering at local shelters.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donate / Contact -->
+  <section id="donate" class="cta">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>Help us spread warmth, knowledge and hope.</h2>
+          <p>Every contribution, whether money, clothes, books or your time as a volunteer, reaches someone who needs it. Get in touch to donate or join us.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="mailto:pssfindiainfo@gmail.com?subject=I%20would%20like%20to%20donate" class="btn btn-white">Donate Now →</a>
+          <a href="mailto:pssfindiainfo@gmail.com?subject=Volunteering%20with%20PSSF" class="btn btn-white" style="background:transparent;color:#fff;border-color:#fff">Become a Volunteer</a>
+          <div class="cta-contact">✉ <a href="mailto:pssfindiainfo@gmail.com">pssfindiainfo@gmail.com</a><br>📍 Noida, Uttar Pradesh</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="brand">
+          <div class="brand-mark"><svg role="img" aria-label="PSSF seal"><use href="#seal"/></svg></div>
+          <div class="brand-name">Prem Swarup Sharma<small>FOUNDATION TRUST</small></div>
+        </a>
+        <p class="foot-about">Since 2012, working for dignity, education and opportunity for people in need.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#initiatives">Initiatives</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#legal-advice">Online Legal Advice</a></li>
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#team">Team</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:pssfindiainfo@gmail.com">pssfindiainfo@gmail.com</a></li>
+          <li>Noida, Uttar Pradesh</li>
+          <li><a href="#donate">Donate</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="yr"></span> Prem Swarup Sharma Foundation Trust. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => document.querySelector('.nav-links').classList.remove('open')));
+  // Legal advice form: sends the query by email through FormSubmit
+  const form = document.getElementById('adviceForm');
+  const statusBox = document.getElementById('f-status');
+  const submitBtn = document.getElementById('f-submit');
+  const RECIPIENT = 'pssfindiainfo@gmail.com';
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    statusBox.className = 'form-status';
+    if (!form.checkValidity()) {
+      statusBox.textContent = 'Please fill in all required fields, enter a valid email and tick the consent box.';
+      statusBox.className = 'form-status err';
+      form.reportValidity();
+      return;
+    }
+    const data = Object.fromEntries(new FormData(form).entries());
+    data._subject = 'Legal Advice Query: ' + (data['Subject'] || '');
+    data._replyto = data.email;
+    data._template = 'table';
+    submitBtn.disabled = true; submitBtn.textContent = 'Sending…';
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/' + RECIPIENT, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+        body: JSON.stringify(data)
+      });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || out.success === 'false' || out.success === false) throw new Error(out.message || 'Send failed');
+      form.reset();
+      statusBox.textContent = 'Thank you. Your query has been sent and an advocate will reply to your email.';
+      statusBox.className = 'form-status ok';
+    } catch (err) {
+      const body = encodeURIComponent(Object.entries(data).filter(([k]) => !k.startsWith('_')).map(([k,v]) => k + ': ' + v).join('\n'));
+      statusBox.innerHTML = 'We could not send your query automatically. <a href="mailto:' + RECIPIENT + '?subject=' + encodeURIComponent(data._subject) + '&body=' + body + '">Click here to send it by email instead</a>.';
+      statusBox.className = 'form-status err';
+    } finally {
+      submitBtn.disabled = false; submitBtn.textContent = 'Send Query →';
+    }
+  });
+</script>
+</body>
+</html>
